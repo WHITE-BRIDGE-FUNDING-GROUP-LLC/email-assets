@@ -28,3 +28,11 @@ This repository holds White Bridge Funding marketing image assets and email HTML
 - Version assets under their own folders to avoid old email designs unexpectedly changing.
 - Public GitHub raw-file links are suitable for internal testing; for high-volume production campaigns, move hosted assets to a proper CDN, branded static-asset domain, or Brevo media library and update the email HTML.
 - Public repository: do not commit recipient/customer data, API keys, or other secrets.
+
+## December 15, 2026 — January Cash Flow Readiness (v01)
+
+- Brevo draft ID: 164 (not scheduled; recipients unassigned).
+- [Original HTML](templates/campaigns/2026-12-15-january-cash-flow-readiness/v01/email.html)
+- [Actual saved Brevo HTML](templates/campaigns/2026-12-15-january-cash-flow-readiness/v01/email-brevo-saved.html)
+- [Asset map and QA limitations](templates/campaigns/2026-12-15-january-cash-flow-readiness/v01/asset-map.json)
+- Three existing approved-layout-v1 icons are reused for internal testing; production hosting and unauthenticated URL checks remain unresolved. Exact original of the website-hosted logo is not established. Didi approval and inbox QA are pending. Old Brevo draft 163 remains pending manual deletion.
