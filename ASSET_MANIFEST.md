@@ -43,3 +43,10 @@ This repository holds White Bridge Funding marketing image assets and email HTML
 - [Original uploaded hero](images/white-bridge/campaigns/2026-12-15-january-cash-flow-readiness/v02/hero-original.webp) and [email JPEG](images/white-bridge/campaigns/2026-12-15-january-cash-flow-readiness/v02/hero-desktop.jpg).
 - [Intended HTML](templates/campaigns/2026-12-15-january-cash-flow-readiness/v02/email.html), [saved Brevo HTML](templates/campaigns/2026-12-15-january-cash-flow-readiness/v02/email-brevo-saved.html), [asset map](templates/campaigns/2026-12-15-january-cash-flow-readiness/v02/asset-map.json).
 - Hero uses a commit-pinned GitHub raw URL for internal review only. Public URL request failed DNS resolution; Brevo production hosting, inbox QA and Didi approval pending. v01 retained.
+
+## December 15, 2026 — January Cash Flow Readiness (v03, poster template)
+
+- Brevo draft 164 updated with user-supplied poster layout; no recipients or schedule.
+- [Intended HTML](templates/campaigns/2026-12-15-january-cash-flow-readiness/v03/email.html), [saved Brevo HTML](templates/campaigns/2026-12-15-january-cash-flow-readiness/v03/email-brevo-saved.html), [asset map](templates/campaigns/2026-12-15-january-cash-flow-readiness/v03/asset-map.json).
+- Reuses v02 hero JPEG at the verified repository commit and existing approved-layout-v1 icons. Relative poster path replaced with pinned GitHub raw URL for internal review only.
+- Saved draft matches intended HTML after normalizing ampersands and surrounding whitespace; all image and CTA URLs match. Unauthenticated URL validation failed at DNS; production Brevo hosting, inbox QA and Didi approval pending. v01 and v02 retained.
