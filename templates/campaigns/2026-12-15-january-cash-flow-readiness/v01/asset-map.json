@@ -1,0 +1,98 @@
+{
+  "campaign": "December 15 – January Cash Flow Readiness – Revised Reference Theme",
+  "brevo_campaign_id": 164,
+  "version": "v01",
+  "approval_status": "reference-theme filename supplied; Didi final approval not verified",
+  "release_status": "draft; not ready to schedule",
+  "source_html": {
+    "path": "templates/campaigns/2026-12-15-january-cash-flow-readiness/v01/email.html",
+    "commit": "6fb95034592de1f0af471bf6487941c42ddc353c",
+    "blob_sha": "e51dbbb67f16b256ea6cb03924c7450ac6ecf37d"
+  },
+  "saved_brevo_html": {
+    "path": "templates/campaigns/2026-12-15-january-cash-flow-readiness/v01/email-brevo-saved.html",
+    "commit": "075642a52ffc6660e0c81c42ea4c9a279c213c10",
+    "blob_sha": "6493051bfa29176aed09729974832ebfc54302ba",
+    "comparison": "Not byte-identical; Brevo unescaped &amp; in CTA URL and removed final newline; image URLs and template tags unchanged."
+  },
+  "assets": [
+    {
+      "purpose": "logo",
+      "github_path": null,
+      "commit": null,
+      "public_url": "https://whitebridgefunding.com/wp-content/uploads/2021/03/whitelogo-1.png",
+      "format": "PNG by URL extension; not confirmed",
+      "dimensions": null,
+      "bytes": null,
+      "alt": "White Bridge Funding Group",
+      "approval_status": "exact GitHub source and approval not verified",
+      "url_check": {
+        "date": "2026-12-14",
+        "result": "DNS resolution failed; not verified"
+      }
+    },
+    {
+      "purpose": "decorative icon 1",
+      "github_path": "images/white-bridge/approved-layout-v1/icon1.jpg",
+      "blob_sha": "0655c04edd9ba5d67bdf56c35e12a15263719a4e",
+      "commit": null,
+      "public_url": "https://raw.githubusercontent.com/WHITE-BRIDGE-FUNDING-GROUP-LLC/email-assets/main/images/white-bridge/approved-layout-v1/icon1.jpg",
+      "format": "JPEG",
+      "bytes": 3369,
+      "dimensions": {
+        "width": 105,
+        "height": 117
+      },
+      "alt": "",
+      "approval_status": "source retrieved, approval not independently verified",
+      "url_check": {
+        "date": "2026-12-14",
+        "result": "GitHub retrieval succeeded; unauthenticated URL check failed at DNS; testing URL only; Brevo production hosting pending"
+      }
+    },
+    {
+      "purpose": "decorative icon 2",
+      "github_path": "images/white-bridge/approved-layout-v1/icon2.jpg",
+      "blob_sha": "65085ab8b80a6e1390c5e47b00797606417e0b62",
+      "commit": null,
+      "public_url": "https://raw.githubusercontent.com/WHITE-BRIDGE-FUNDING-GROUP-LLC/email-assets/main/images/white-bridge/approved-layout-v1/icon2.jpg",
+      "format": "JPEG",
+      "bytes": 3173,
+      "dimensions": {
+        "width": 104,
+        "height": 110
+      },
+      "alt": "",
+      "approval_status": "source retrieved, approval not independently verified",
+      "url_check": {
+        "date": "2026-12-14",
+        "result": "GitHub retrieval succeeded; unauthenticated URL check failed at DNS; testing URL only; Brevo production hosting pending"
+      }
+    },
+    {
+      "purpose": "decorative icon 3",
+      "github_path": "images/white-bridge/approved-layout-v1/icon3.jpg",
+      "blob_sha": "b693dbd725c7130d7c7aeda5f0950b46a0612304",
+      "commit": null,
+      "public_url": "https://raw.githubusercontent.com/WHITE-BRIDGE-FUNDING-GROUP-LLC/email-assets/main/images/white-bridge/approved-layout-v1/icon3.jpg",
+      "format": "JPEG",
+      "bytes": 2751,
+      "dimensions": {
+        "width": 106,
+        "height": 110
+      },
+      "alt": "",
+      "approval_status": "source retrieved, approval not independently verified",
+      "url_check": {
+        "date": "2026-12-14",
+        "result": "GitHub retrieval succeeded; unauthenticated URL check failed at DNS; testing URL only; Brevo production hosting pending"
+      }
+    }
+  ],
+  "limitations": [
+    "Brevo Content Library upload unavailable via connected tools",
+    "No recipient groups assigned",
+    "No inbox tests or final authorization",
+    "Old draft 163 remains; deletion action unavailable"
+  ]
+}
