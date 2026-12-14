@@ -1,0 +1,110 @@
+{
+  "campaign": "December 15 – January Cash Flow Readiness – Revised Reference Theme",
+  "brevo_campaign_id": 164,
+  "version": "v03",
+  "approval_status": "User requested uploaded poster template; Didi final approval not verified",
+  "release_status": "internal-review draft only; not ready to schedule",
+  "source_html": {
+    "path": "templates/campaigns/2026-12-15-january-cash-flow-readiness/v03/email.html",
+    "commit": "e6104c832a109da7f53ee4c43846cecf51f85d70",
+    "blob_sha": "04b13cddf46c183eb9ae847f6c4c0972cf138ec9"
+  },
+  "saved_brevo_html": {
+    "path": "templates/campaigns/2026-12-15-january-cash-flow-readiness/v03/email-brevo-saved.html",
+    "commit": "c4c668631e32c0637340f06eb8863c9aaa0158a9",
+    "blob_sha": "f701e18bfff0eb4112f320dc129d6516493d8fde",
+    "comparison": "Matches intended HTML after normalizing ampersands and surrounding whitespace."
+  },
+  "assets": [
+    {
+      "purpose": "hero",
+      "github_path": "images/white-bridge/campaigns/2026-12-15-january-cash-flow-readiness/v02/hero-desktop.jpg",
+      "commit": "06f0c3707eff9f8452c33098f7ab636fa94dce2f",
+      "blob_sha": "8dd9a5007f9b36a2fe786c0771859bd0aebee1df",
+      "original": {
+        "path": "images/white-bridge/campaigns/2026-12-15-january-cash-flow-readiness/v02/hero-original.webp",
+        "blob_sha": "e0954262f9ac701a70f17fd63268bb9af1a3433d",
+        "format": "WEBP",
+        "bytes": 92590
+      },
+      "public_url": "https://raw.githubusercontent.com/WHITE-BRIDGE-FUNDING-GROUP-LLC/email-assets/06f0c3707eff9f8452c33098f7ab636fa94dce2f/images/white-bridge/campaigns/2026-12-15-january-cash-flow-readiness/v02/hero-desktop.jpg",
+      "format": "JPEG",
+      "bytes": 131169,
+      "dimensions": {
+        "width": 1200,
+        "height": 445
+      },
+      "alt": "White Bridge Funding Group — Is Your Business Ready for January? Three financial priorities to review before the new year.",
+      "approval_status": "supplied by user; pending Didi final approval",
+      "url_check": {
+        "date": "2026-12-14",
+        "result": "Repository file and blob SHA verified; unauthenticated HTTPS request failed at DNS resolution. Internal review only; production Brevo hosting pending."
+      }
+    },
+    {
+      "purpose": "decorative icon 1",
+      "github_path": "images/white-bridge/approved-layout-v1/icon1.jpg",
+      "blob_sha": "0655c04edd9ba5d67bdf56c35e12a15263719a4e",
+      "commit": null,
+      "public_url": "https://raw.githubusercontent.com/WHITE-BRIDGE-FUNDING-GROUP-LLC/email-assets/main/images/white-bridge/approved-layout-v1/icon1.jpg",
+      "format": "JPEG",
+      "bytes": 3369,
+      "dimensions": {
+        "width": 105,
+        "height": 117
+      },
+      "alt": "",
+      "approval_status": "source retrieved, approval not independently verified",
+      "url_check": {
+        "date": "2026-12-14",
+        "result": "Repository file and blob SHA verified; unauthenticated HTTPS request failed at DNS resolution. Internal review only; production Brevo hosting pending."
+      }
+    },
+    {
+      "purpose": "decorative icon 2",
+      "github_path": "images/white-bridge/approved-layout-v1/icon2.jpg",
+      "blob_sha": "65085ab8b80a6e1390c5e47b00797606417e0b62",
+      "commit": null,
+      "public_url": "https://raw.githubusercontent.com/WHITE-BRIDGE-FUNDING-GROUP-LLC/email-assets/main/images/white-bridge/approved-layout-v1/icon2.jpg",
+      "format": "JPEG",
+      "bytes": 3173,
+      "dimensions": {
+        "width": 104,
+        "height": 110
+      },
+      "alt": "",
+      "approval_status": "source retrieved, approval not independently verified",
+      "url_check": {
+        "date": "2026-12-14",
+        "result": "Repository file and blob SHA verified; unauthenticated HTTPS request failed at DNS resolution. Internal review only; production Brevo hosting pending."
+      }
+    },
+    {
+      "purpose": "decorative icon 3",
+      "github_path": "images/white-bridge/approved-layout-v1/icon3.jpg",
+      "blob_sha": "b693dbd725c7130d7c7aeda5f0950b46a0612304",
+      "commit": null,
+      "public_url": "https://raw.githubusercontent.com/WHITE-BRIDGE-FUNDING-GROUP-LLC/email-assets/main/images/white-bridge/approved-layout-v1/icon3.jpg",
+      "format": "JPEG",
+      "bytes": 2751,
+      "dimensions": {
+        "width": 106,
+        "height": 110
+      },
+      "alt": "",
+      "approval_status": "source retrieved, approval not independently verified",
+      "url_check": {
+        "date": "2026-12-14",
+        "result": "Repository file and blob SHA verified; unauthenticated HTTPS request failed at DNS resolution. Internal review only; production Brevo hosting pending."
+      }
+    }
+  ],
+  "limitations": [
+    "Brevo Content Library upload unavailable via connected tools",
+    "Public image content-type and live CTA destinations not verified",
+    "No recipient groups assigned",
+    "No inbox tests or final authorization",
+    "Old draft 163 remains; deletion action unavailable",
+    "Supplied poster contains the main visual headline and logo; body, funding details, CTA and unsubscribe remain live HTML."
+  ]
+}
