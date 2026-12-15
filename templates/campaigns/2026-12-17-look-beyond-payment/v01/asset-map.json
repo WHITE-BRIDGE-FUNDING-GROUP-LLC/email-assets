@@ -1,0 +1,58 @@
+{
+  "campaign": "December 17 – Look Beyond the Payment",
+  "brevo_campaign_id": null,
+  "version": "v01",
+  "release_status": "Internal review only; not ready to schedule",
+  "source_html": {
+    "path": "templates/campaigns/2026-12-17-look-beyond-payment/v01/email.html",
+    "commit": "d9b34aac39e197a84005fd6431bfb350156ad2e3",
+    "blob_sha": "631fe93a1cef0fce5536b3f38183dc2c08661dd0"
+  },
+  "assets": [
+    {
+      "purpose": "logo",
+      "github_path": "images/white-bridge/shared/logo-original.png",
+      "commit": "15432cffa7f508125aeb9fcd86d949b1d479b72e",
+      "blob_sha": "bc4240f25e2b37b74f6f23e3d0628614e660bdff",
+      "public_url": "https://raw.githubusercontent.com/WHITE-BRIDGE-FUNDING-GROUP-LLC/email-assets/15432cffa7f508125aeb9fcd86d949b1d479b72e/images/white-bridge/shared/logo-original.png",
+      "format": "PNG",
+      "bytes": 17454,
+      "dimensions": {
+        "width": 194,
+        "height": 118
+      },
+      "alt": "White Bridge Funding Group",
+      "version": "existing repository asset reused; v01 email",
+      "approval_status": "Repository asset retrieved and visually inspected; Didi approval for this campaign pending",
+      "url_check": {
+        "date": "2026-12-15",
+        "result": "GitHub repository retrieval verified. Public unauthenticated HTTPS request not verified (DNS resolution failure); internal preview only. Brevo Content Library upload not exposed by connector."
+      }
+    },
+    {
+      "purpose": "hero",
+      "github_path": "images/white-bridge/v8/financial-desk.jpg",
+      "commit": "15432cffa7f508125aeb9fcd86d949b1d479b72e",
+      "blob_sha": "dcfb4dffc834570466114301baad496590684842",
+      "public_url": "https://raw.githubusercontent.com/WHITE-BRIDGE-FUNDING-GROUP-LLC/email-assets/15432cffa7f508125aeb9fcd86d949b1d479b72e/images/white-bridge/v8/financial-desk.jpg",
+      "format": "JPEG",
+      "bytes": 186064,
+      "dimensions": {
+        "height": 800,
+        "width": 1200
+      },
+      "alt": "Calculator, financial report and notebook on a business desk",
+      "version": "existing repository asset reused; v01 email",
+      "approval_status": "Repository asset retrieved and visually inspected; Didi approval for this campaign pending",
+      "url_check": {
+        "date": "2026-12-15",
+        "result": "GitHub repository retrieval verified. Public unauthenticated HTTPS request not verified (DNS resolution failure); internal preview only. Brevo Content Library upload not exposed by connector."
+      }
+    }
+  ],
+  "qa": {
+    "html": "Static source checked; absolute image URLs, live headline/CTA/footer, personalization fallback, unsubscribe; actual inbox rendering not tested",
+    "links": "Source destinations checked; live redirects and CRM attribution not verified",
+    "approval": "Edmer review and Didi approval pending"
+  }
+}
