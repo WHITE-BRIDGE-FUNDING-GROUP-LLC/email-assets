@@ -50,3 +50,9 @@ This repository holds White Bridge Funding marketing image assets and email HTML
 - [Intended HTML](templates/campaigns/2026-12-15-january-cash-flow-readiness/v03/email.html), [saved Brevo HTML](templates/campaigns/2026-12-15-january-cash-flow-readiness/v03/email-brevo-saved.html), [asset map](templates/campaigns/2026-12-15-january-cash-flow-readiness/v03/asset-map.json).
 - Reuses v02 hero JPEG at the verified repository commit and existing approved-layout-v1 icons. Relative poster path replaced with pinned GitHub raw URL for internal review only.
 - Saved draft matches intended HTML after normalizing ampersands and surrounding whitespace; all image and CTA URLs match. Unauthenticated URL validation failed at DNS; production Brevo hosting, inbox QA and Didi approval pending. v01 and v02 retained.
+
+## December 17, 2026 — Look Beyond the Payment (v01, internal review)
+
+- [Email HTML](templates/campaigns/2026-12-17-look-beyond-payment/v01/email.html), [asset map](templates/campaigns/2026-12-17-look-beyond-payment/v01/asset-map.json), [campaign notes](templates/campaigns/2026-12-17-look-beyond-payment/v01/campaign-notes.md).
+- Reuses the original shared logo and V8 financial desk photo, pinned to their verified repository commit. Public image validation, production Brevo hosting, inbox tests and Didi approval pending.
+- No Brevo campaign created or scheduled.
