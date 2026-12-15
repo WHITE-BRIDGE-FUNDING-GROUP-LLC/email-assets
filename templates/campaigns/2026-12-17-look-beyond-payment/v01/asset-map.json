@@ -1,8 +1,8 @@
 {
   "campaign": "December 17 – Look Beyond the Payment",
-  "brevo_campaign_id": null,
+  "brevo_campaign_id": 165,
   "version": "v01",
-  "release_status": "Internal review only; not ready to schedule",
+  "release_status": "Brevo draft; not scheduled, not sent; final QA and approval pending",
   "source_html": {
     "path": "templates/campaigns/2026-12-17-look-beyond-payment/v01/email.html",
     "commit": "d9b34aac39e197a84005fd6431bfb350156ad2e3",
@@ -53,6 +53,24 @@
   "qa": {
     "html": "Static source checked; absolute image URLs, live headline/CTA/footer, personalization fallback, unsubscribe; actual inbox rendering not tested",
     "links": "Source destinations checked; live redirects and CRM attribution not verified",
-    "approval": "Edmer review and Didi approval pending"
+    "approval": "Edmer review and Didi approval pending",
+    "brevo_readback": {
+      "campaign_id": 165,
+      "status": "draft",
+      "sender": "boris@whitebridgefunding.com",
+      "recipient_list_ids": [
+        18,
+        19
+      ],
+      "scheduled_at": null,
+      "source_match_after_normalization": true
+    },
+    "audience": "Lists 18 and 19 assigned; final deduplication and DNC/unsubscribe checks pending"
+  },
+  "saved_brevo_html": {
+    "path": "templates/campaigns/2026-12-17-look-beyond-payment/v01/email-brevo-saved.html",
+    "commit": "07059048cbc3a4d006f6dd4ccb94d24a2b08476a",
+    "blob_sha": "67116d59df169868eb33731013d6d66a343ccd6e",
+    "comparison": "Matches source after normalizing ampersands and surrounding whitespace."
   }
 }
