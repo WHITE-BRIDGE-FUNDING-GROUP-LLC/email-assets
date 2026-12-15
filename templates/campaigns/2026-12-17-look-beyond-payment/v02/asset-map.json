@@ -1,0 +1,126 @@
+{
+  "campaign": "December 17 – Financial Insights – The True Cost of Business Financing",
+  "brevo_campaign_id": 165,
+  "version": "v02",
+  "approval_status": "User requested reference theme; Didi final approval pending",
+  "release_status": "Draft only",
+  "original_reference": {
+    "path": "templates/campaigns/2026-12-17-look-beyond-payment/v02/reference-original.html",
+    "commit": "dca2de979a0b80dea7f6daba0620f84ec5375b0e",
+    "blob_sha": "7113288f16e036131d278d78108d7a02780a6682"
+  },
+  "source_html": {
+    "path": "templates/campaigns/2026-12-17-look-beyond-payment/v02/email.html",
+    "commit": "14de806fa5d0aba133b8a003bf41811af5ada48e",
+    "blob_sha": "1721d8cadd6172fc778a127d4b8acb74903cd327"
+  },
+  "saved_brevo_html": {
+    "path": "templates/campaigns/2026-12-17-look-beyond-payment/v02/email-brevo-saved.html",
+    "commit": "e17809092112c4bea24282473ae851c715c95a43",
+    "blob_sha": "e6ff585201e7f410e49b8bf4183d2d23d1f9ad8a",
+    "comparison": "Matches after normalizing ampersands and surrounding whitespace."
+  },
+  "assets": [
+    {
+      "purpose": "logo",
+      "github_path": null,
+      "commit": null,
+      "public_url": "https://whitebridgefunding.com/wp-content/uploads/2021/03/whitelogo-1.png",
+      "format": "PNG by URL extension; not confirmed",
+      "dimensions": null,
+      "bytes": null,
+      "alt": "White Bridge Funding Group",
+      "approval_status": "exact GitHub source and approval not verified",
+      "url_check": {
+        "date": "2026-12-15",
+        "result": "Referenced from existing approved reference theme; public image loading not independently verified for this campaign."
+      }
+    },
+    {
+      "purpose": "hero",
+      "github_path": "images/white-bridge/campaigns/2026-12-17-look-beyond-payment/v02/hero-desktop.jpg",
+      "commit": "8258ccbb1e5c30d740e57d08e9ef44656bc775ff",
+      "blob_sha": "77040ffa50f07e48c01073c62d31cab405e6c70b",
+      "public_url": "https://raw.githubusercontent.com/WHITE-BRIDGE-FUNDING-GROUP-LLC/email-assets/8258ccbb1e5c30d740e57d08e9ef44656bc775ff/images/white-bridge/campaigns/2026-12-17-look-beyond-payment/v02/hero-desktop.jpg",
+      "format": "JPEG",
+      "bytes": 66024,
+      "dimensions": {
+        "width": 622,
+        "height": 475
+      },
+      "alt": "Business financing documents, pen and calculator on an office desk",
+      "approval_status": "Exact matching library JPEG archived; Didi approval pending",
+      "url_check": {
+        "date": "2026-12-15",
+        "result": "Repository bytes verified exactly; unauthenticated public URL not verified; internal review only. Brevo Content Library upload unavailable."
+      }
+    },
+    {
+      "purpose": "decorative icon 1",
+      "github_path": "images/white-bridge/approved-layout-v1/icon1.jpg",
+      "blob_sha": "0655c04edd9ba5d67bdf56c35e12a15263719a4e",
+      "commit": null,
+      "public_url": "https://raw.githubusercontent.com/WHITE-BRIDGE-FUNDING-GROUP-LLC/email-assets/main/images/white-bridge/approved-layout-v1/icon1.jpg",
+      "format": "JPEG",
+      "bytes": 3369,
+      "dimensions": {
+        "width": 105,
+        "height": 117
+      },
+      "alt": "",
+      "approval_status": "source retrieved, approval not independently verified",
+      "url_check": {
+        "date": "2026-12-15",
+        "result": "Referenced from existing approved reference theme; public image loading not independently verified for this campaign."
+      }
+    },
+    {
+      "purpose": "decorative icon 2",
+      "github_path": "images/white-bridge/approved-layout-v1/icon2.jpg",
+      "blob_sha": "65085ab8b80a6e1390c5e47b00797606417e0b62",
+      "commit": null,
+      "public_url": "https://raw.githubusercontent.com/WHITE-BRIDGE-FUNDING-GROUP-LLC/email-assets/main/images/white-bridge/approved-layout-v1/icon2.jpg",
+      "format": "JPEG",
+      "bytes": 3173,
+      "dimensions": {
+        "width": 104,
+        "height": 110
+      },
+      "alt": "",
+      "approval_status": "source retrieved, approval not independently verified",
+      "url_check": {
+        "date": "2026-12-15",
+        "result": "Referenced from existing approved reference theme; public image loading not independently verified for this campaign."
+      }
+    },
+    {
+      "purpose": "decorative icon 3",
+      "github_path": "images/white-bridge/approved-layout-v1/icon3.jpg",
+      "blob_sha": "b693dbd725c7130d7c7aeda5f0950b46a0612304",
+      "commit": null,
+      "public_url": "https://raw.githubusercontent.com/WHITE-BRIDGE-FUNDING-GROUP-LLC/email-assets/main/images/white-bridge/approved-layout-v1/icon3.jpg",
+      "format": "JPEG",
+      "bytes": 2751,
+      "dimensions": {
+        "width": 106,
+        "height": 110
+      },
+      "alt": "",
+      "approval_status": "source retrieved, approval not independently verified",
+      "url_check": {
+        "date": "2026-12-15",
+        "result": "Referenced from existing approved reference theme; public image loading not independently verified for this campaign."
+      }
+    }
+  ],
+  "qa": {
+    "draft_status": "draft",
+    "recipient_lists": [
+      18,
+      19
+    ],
+    "sender": "boris@whitebridgefunding.com",
+    "scheduled_at": null,
+    "remaining": "Production image hosting, live URLs, suppression and overlap review, inbox QA, Didi approval."
+  }
+}
