@@ -56,3 +56,9 @@ This repository holds White Bridge Funding marketing image assets and email HTML
 - [Email HTML](templates/campaigns/2026-12-17-look-beyond-payment/v01/email.html), [asset map](templates/campaigns/2026-12-17-look-beyond-payment/v01/asset-map.json), [campaign notes](templates/campaigns/2026-12-17-look-beyond-payment/v01/campaign-notes.md).
 - Reuses the original shared logo and V8 financial desk photo, pinned to their verified repository commit. Public image validation, production Brevo hosting, inbox tests and Didi approval pending.
 - No Brevo campaign created or scheduled.
+
+## December 17, 2026 — Look Beyond the Payment (v01, Brevo draft)
+
+- Brevo campaign 165; draft, not scheduled or sent. Verified sender Boris Kataev (ID 3) and recipient lists 18 and 19.
+- [Source HTML](templates/campaigns/2026-12-17-look-beyond-payment/v01/email.html), [saved Brevo HTML](templates/campaigns/2026-12-17-look-beyond-payment/v01/email-brevo-saved.html), [asset map](templates/campaigns/2026-12-17-look-beyond-payment/v01/asset-map.json).
+- Saved HTML matches source after normalizing ampersands and surrounding whitespace. Image and CTA URLs match; public URL validation, production image hosting, suppression and overlap checks, inbox QA and Didi approval remain pending.
