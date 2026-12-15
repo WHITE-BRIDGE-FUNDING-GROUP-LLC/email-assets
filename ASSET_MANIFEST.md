@@ -69,3 +69,10 @@ This repository holds White Bridge Funding marketing image assets and email HTML
 - [Original reference HTML](templates/campaigns/2026-12-17-look-beyond-payment/v02/reference-original.html), [Brevo-ready source](templates/campaigns/2026-12-17-look-beyond-payment/v02/email.html), [saved Brevo HTML](templates/campaigns/2026-12-17-look-beyond-payment/v02/email-brevo-saved.html), [asset map](templates/campaigns/2026-12-17-look-beyond-payment/v02/asset-map.json).
 - [Exact supplied hero JPEG](images/white-bridge/campaigns/2026-12-17-look-beyond-payment/v02/hero-desktop.jpg), archived and byte-verified. Local image path replaced with commit-pinned GitHub raw URL for internal review. Existing reference logo and three icons retained.
 - Saved draft matches intended HTML after normalization of ampersands and surrounding whitespace; image and CTA URLs match. Public image availability, production Brevo hosting, inbox rendering, audience suppression/overlap checks and Didi approval remain pending. v01 retained.
+
+## December 17, 2026 — The True Cost of Business Financing (v03, WhatsApp CTA)
+
+- Brevo draft 165 updated in place; verified draft, no schedule, zero sent. Sender Boris Kataev and lists 18/19 unchanged.
+- [Updated HTML](templates/campaigns/2026-12-17-look-beyond-payment/v03/email.html), [saved Brevo HTML](templates/campaigns/2026-12-17-look-beyond-payment/v03/email-brevo-saved.html), [asset map](templates/campaigns/2026-12-17-look-beyond-payment/v03/asset-map.json).
+- Reused [original WhatsApp PNG](images/white-bridge/shared/whatsapp-icon.png) from campaign 111 and V6.3; pinned image URL, green #137A32 background, white text, unchanged shared WhatsApp link. Only WhatsApp button modified; v02 retained.
+- Saved HTML matches source after normalizing ampersands and surrounding whitespace. Public image loading, production hosting, inbox QA, audience suppression/overlap checks and Didi approval remain pending.
