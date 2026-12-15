@@ -62,3 +62,10 @@ This repository holds White Bridge Funding marketing image assets and email HTML
 - Brevo campaign 165; draft, not scheduled or sent. Verified sender Boris Kataev (ID 3) and recipient lists 18 and 19.
 - [Source HTML](templates/campaigns/2026-12-17-look-beyond-payment/v01/email.html), [saved Brevo HTML](templates/campaigns/2026-12-17-look-beyond-payment/v01/email-brevo-saved.html), [asset map](templates/campaigns/2026-12-17-look-beyond-payment/v01/asset-map.json).
 - Saved HTML matches source after normalizing ampersands and surrounding whitespace. Image and CTA URLs match; public URL validation, production image hosting, suppression and overlap checks, inbox QA and Didi approval remain pending.
+
+## December 17, 2026 — The True Cost of Business Financing (v02, reference theme)
+
+- Brevo campaign 165 updated in place; draft, not scheduled or sent. Sender Boris Kataev (ID 3), recipient lists 18 and 19 retained.
+- [Original reference HTML](templates/campaigns/2026-12-17-look-beyond-payment/v02/reference-original.html), [Brevo-ready source](templates/campaigns/2026-12-17-look-beyond-payment/v02/email.html), [saved Brevo HTML](templates/campaigns/2026-12-17-look-beyond-payment/v02/email-brevo-saved.html), [asset map](templates/campaigns/2026-12-17-look-beyond-payment/v02/asset-map.json).
+- [Exact supplied hero JPEG](images/white-bridge/campaigns/2026-12-17-look-beyond-payment/v02/hero-desktop.jpg), archived and byte-verified. Local image path replaced with commit-pinned GitHub raw URL for internal review. Existing reference logo and three icons retained.
+- Saved draft matches intended HTML after normalization of ampersands and surrounding whitespace; image and CTA URLs match. Public image availability, production Brevo hosting, inbox rendering, audience suppression/overlap checks and Didi approval remain pending. v01 retained.
