@@ -82,3 +82,10 @@ This repository holds White Bridge Funding marketing image assets and email HTML
 - Brevo draft 165 updated and verified unscheduled; recipient lists and sender unchanged.
 - [Green-background WhatsApp PNG](images/white-bridge/campaigns/2026-12-17-look-beyond-payment/v04/whatsapp-icon-green.png) derived from original shared icon; exact background #137A32, white symbol. Prior assets unchanged.
 - [Source HTML](templates/campaigns/2026-12-17-look-beyond-payment/v04/email.html), [saved Brevo HTML](templates/campaigns/2026-12-17-look-beyond-payment/v04/email-brevo-saved.html), [asset map](templates/campaigns/2026-12-17-look-beyond-payment/v04/asset-map.json). Saved content matches after normalization; public image and inbox tests, production hosting, audience QA and Didi approval remain pending.
+
+## December 24, 2026 — Christmas Greetings (v01, Brevo draft)
+
+- Brevo campaign 166 created and verified draft, no schedule, zero sent; Boris Kataev sender ID 3, lists 18 and 19.
+- [Source HTML](templates/campaigns/2026-12-24-christmas-greetings/v01/email.html), [saved Brevo HTML](templates/campaigns/2026-12-24-christmas-greetings/v01/email-brevo-saved.html), [asset map](templates/campaigns/2026-12-24-christmas-greetings/v01/asset-map.json).
+- Relationship-focused holiday greeting with original shared logo, live navy/cream/gold greeting and gold stars; no promotional funding CTA. Saved HTML matches source after normalizing ampersands and whitespace.
+- Production logo hosting and public URL verification, inbox tests, audience overlap and suppression review, and Didi approval pending.
