@@ -89,3 +89,10 @@ This repository holds White Bridge Funding marketing image assets and email HTML
 - [Source HTML](templates/campaigns/2026-12-24-christmas-greetings/v01/email.html), [saved Brevo HTML](templates/campaigns/2026-12-24-christmas-greetings/v01/email-brevo-saved.html), [asset map](templates/campaigns/2026-12-24-christmas-greetings/v01/asset-map.json).
 - Relationship-focused holiday greeting with original shared logo, live navy/cream/gold greeting and gold stars; no promotional funding CTA. Saved HTML matches source after normalizing ampersands and whitespace.
 - Production logo hosting and public URL verification, inbox tests, audience overlap and suppression review, and Didi approval pending.
+
+## December 24, 2026 — Christmas Greetings (v02, image header)
+
+- Brevo campaign 166 updated in place; verified draft, not scheduled, zero sent. Boris sender ID 3 and recipient lists 18 and 19 retained.
+- [Header JPEG](images/white-bridge/campaigns/2026-12-24-christmas-greetings/v02/hero-desktop.jpg) exact uploaded bytes verified; 1200 x 675, 296363 bytes, commit-pinned for internal review.
+- [Source HTML](templates/campaigns/2026-12-24-christmas-greetings/v02/email.html), [saved Brevo HTML](templates/campaigns/2026-12-24-christmas-greetings/v02/email-brevo-saved.html), [asset map](templates/campaigns/2026-12-24-christmas-greetings/v02/asset-map.json). Saved HTML matches source after normalization. v01 retained.
+- Public image loading, Brevo production image hosting, received-email tests, audience suppression/overlap review and Didi approval pending.
