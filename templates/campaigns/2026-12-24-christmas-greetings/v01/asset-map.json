@@ -1,0 +1,48 @@
+{
+  "campaign": "WBF – December 24 – Christmas Greetings 2026",
+  "brevo_campaign_id": 166,
+  "version": "v01",
+  "release_status": "Draft only; Didi approval pending",
+  "source_html": {
+    "path": "templates/campaigns/2026-12-24-christmas-greetings/v01/email.html",
+    "commit": "b1958f753b7c798d93e11b6998ca0bafa820db78",
+    "blob_sha": "b4f65ed47200a8413dc8c15a69bfbd0ff2a3949c"
+  },
+  "saved_brevo_html": {
+    "path": "templates/campaigns/2026-12-24-christmas-greetings/v01/email-brevo-saved.html",
+    "commit": "1f5edbe7edfc0e5a81e7aacc15f55acad5ab52bd",
+    "blob_sha": "f04c382ecda7b269ced9953d70c55e3d40a5b08d",
+    "comparison": "Matches after normalizing ampersands and surrounding whitespace."
+  },
+  "assets": [
+    {
+      "purpose": "Original logo",
+      "github_path": "images/white-bridge/shared/logo-original.png",
+      "commit": "4fb310d35a491bf9e115e50c825216cae92317e5",
+      "blob_sha": "bc4240f25e2b37b74f6f23e3d0628614e660bdff",
+      "public_url": "https://raw.githubusercontent.com/WHITE-BRIDGE-FUNDING-GROUP-LLC/email-assets/4fb310d35a491bf9e115e50c825216cae92317e5/images/white-bridge/shared/logo-original.png",
+      "format": "PNG",
+      "bytes": 17454,
+      "dimensions": {
+        "width": 194,
+        "height": 118
+      },
+      "alt": "White Bridge Funding Group",
+      "approval_status": "Original repository logo; final campaign approval pending",
+      "url_check": {
+        "date": "2026-12-17",
+        "result": "Repository retrieval verified; public image loading not tested this turn, production hosting pending"
+      }
+    }
+  ],
+  "qa": {
+    "draft_status": "draft",
+    "recipient_lists": [
+      18,
+      19
+    ],
+    "scheduled_at": null,
+    "design": "Live greeting text and decorative stars; no promotional CTA; no hero photograph",
+    "remaining": "Public logo loading, inbox rendering, final audience suppression/overlap, Didi approval"
+  }
+}
