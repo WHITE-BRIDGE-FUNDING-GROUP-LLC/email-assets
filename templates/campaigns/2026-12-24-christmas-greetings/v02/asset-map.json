@@ -1,0 +1,48 @@
+{
+  "campaign": "WBF – December 24 – Christmas Greetings 2026",
+  "brevo_campaign_id": 166,
+  "version": "v02",
+  "release_status": "Internal review draft only; not approved for release",
+  "source_html": {
+    "path": "templates/campaigns/2026-12-24-christmas-greetings/v02/email.html",
+    "commit": "65c0ad2fd58cd3c66ce5c6b0f142f98b34fe1a1d",
+    "blob_sha": "ff1bf1f81929baf577b9df29f9f4fc6bdede731a"
+  },
+  "saved_brevo_html": {
+    "path": "templates/campaigns/2026-12-24-christmas-greetings/v02/email-brevo-saved.html",
+    "commit": "e6ad1643c264feadf4fd10215adbc771746c28a3",
+    "blob_sha": "ff56d7ac1db6fc766e269614a4418abfce2ebdac",
+    "comparison": "Matches after normalizing ampersands and whitespace"
+  },
+  "assets": [
+    {
+      "purpose": "Full-width Christmas greeting header",
+      "github_path": "images/white-bridge/campaigns/2026-12-24-christmas-greetings/v02/hero-desktop.jpg",
+      "commit": "7499c04e78d56004e83b3b54d143c25c4094fdc6",
+      "blob_sha": "07a8eda5fbd9a127ca6faeec33ff3f5d343c885a",
+      "public_url": "https://raw.githubusercontent.com/WHITE-BRIDGE-FUNDING-GROUP-LLC/email-assets/7499c04e78d56004e83b3b54d143c25c4094fdc6/images/white-bridge/campaigns/2026-12-24-christmas-greetings/v02/hero-desktop.jpg",
+      "format": "JPEG",
+      "bytes": 296363,
+      "dimensions": {
+        "width": 1200,
+        "height": 675
+      },
+      "alt": "White Bridge Funding Group — Merry Christmas and Happy Holidays! Wishing you, your family and your business a joyful holiday season.",
+      "approval_status": "User requested image header; Didi final approval pending",
+      "url_check": {
+        "date": "2026-12-17",
+        "result": "Exact JPEG bytes and commit verified in repository; unauthenticated image loading not verified, Brevo production hosting unavailable through connector"
+      }
+    }
+  ],
+  "qa": {
+    "status": "draft",
+    "recipient_lists": [
+      18,
+      19
+    ],
+    "sender": "boris@whitebridgefunding.com",
+    "scheduled_at": null,
+    "remaining": "Public image loading, production hosting, received-email tests, final audience suppression and Didi approval"
+  }
+}
