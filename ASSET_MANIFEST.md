@@ -108,3 +108,8 @@ This repository holds White Bridge Funding marketing image assets and email HTML
 - Brevo draft 169 updated with approved lighter-background artwork only. Version v02 and campaign 167 unchanged. Verified unscheduled, no recipients, zero sent; sender ID 2 retained.
 - [Lighter artwork JPEG](images/white-bridge/campaigns/2026-12-24-christmas-appreciation/v03/lighter-artwork.jpg), 1122 x 1402, commit-pinned and downloaded via public HTTPS; verified identical to local optimized JPEG (SHA-256 bc2153d761ad0237bdac55c74a08e454ce2ad71f86dd88e910f9a497c2251217).
 - [Source HTML](templates/campaigns/2026-12-24-christmas-appreciation/v03/email.html), [saved Brevo HTML](templates/campaigns/2026-12-24-christmas-appreciation/v03/email-brevo-saved.html), [asset map](templates/campaigns/2026-12-24-christmas-appreciation/v03/asset-map.json). Saved HTML matches source; only image URL changed. Internal review; production Brevo media hosting and inbox testing remain pending, as does Didi's send approval.
+
+## December 24, 2026 — Refined Christmas Appreciation (v04, blended email background)
+
+- Brevo draft 169 updated only to blend the surrounding email and footer background with the lighter artwork: sampled warm ivory #FAF0E7. v03 artwork retained unchanged. Campaign 167 untouched.
+- [Source HTML](templates/campaigns/2026-12-24-christmas-appreciation/v04/email.html), [saved Brevo HTML](templates/campaigns/2026-12-24-christmas-appreciation/v04/email-brevo-saved.html), [asset map](templates/campaigns/2026-12-24-christmas-appreciation/v04/asset-map.json). Readback matches source; verified draft, no schedule, no recipients, zero sent. Production media hosting, a fresh inbox test and Didi's send approval remain pending.
