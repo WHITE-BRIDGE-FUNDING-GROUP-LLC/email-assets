@@ -1,0 +1,26 @@
+{
+  "campaignId": 169,
+  "status": "draft",
+  "background": "#FAF0E7",
+  "assets": {
+    "logo-header": {
+      "url": "https://raw.githubusercontent.com/WHITE-BRIDGE-FUNDING-GROUP-LLC/email-assets/4c850b86ba7d33881512a50caacb38b0e1ccca38/images/white-bridge/campaigns/2026-12-24-christmas-appreciation/v05/logo-header.jpg",
+      "width": 1122,
+      "height": 232,
+      "sha256": "6e06c0a24b149143b167ea297829fde6aa742e41c3124f9dce4de84caba853a4",
+      "link": "https://whitebridgefunding.com/"
+    },
+    "greeting-body": {
+      "url": "https://raw.githubusercontent.com/WHITE-BRIDGE-FUNDING-GROUP-LLC/email-assets/4c850b86ba7d33881512a50caacb38b0e1ccca38/images/white-bridge/campaigns/2026-12-24-christmas-appreciation/v05/greeting-body.jpg",
+      "width": 1122,
+      "height": 1170,
+      "sha256": "5289c1f868c74397c65c235738b3ed90be88e529a24569db82ca60bbf16746f9",
+      "link": null
+    }
+  },
+  "assetCommit": "4c850b86ba7d33881512a50caacb38b0e1ccca38",
+  "publicDownloadVerified": true,
+  "htmlReadbackMatched": true,
+  "productionHosting": "pending",
+  "inboxTesting": "pending"
+}

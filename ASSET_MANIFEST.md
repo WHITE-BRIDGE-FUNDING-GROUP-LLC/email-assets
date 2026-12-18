@@ -113,3 +113,9 @@ This repository holds White Bridge Funding marketing image assets and email HTML
 
 - Brevo draft 169 updated only to blend the surrounding email and footer background with the lighter artwork: sampled warm ivory #FAF0E7. v03 artwork retained unchanged. Campaign 167 untouched.
 - [Source HTML](templates/campaigns/2026-12-24-christmas-appreciation/v04/email.html), [saved Brevo HTML](templates/campaigns/2026-12-24-christmas-appreciation/v04/email-brevo-saved.html), [asset map](templates/campaigns/2026-12-24-christmas-appreciation/v04/asset-map.json). Readback matches source; verified draft, no schedule, no recipients, zero sent. Production media hosting, a fresh inbox test and Didi's send approval remain pending.
+
+## December 24, 2026 — Refined Christmas Appreciation (v05, linked logo)
+
+- Brevo draft 169 updated to link only the top logo-header area to https://whitebridgefunding.com/. The approved v03 artwork was sliced at its existing header boundary without redesign; the remaining greeting is not linked. Blended ivory #FAF0E7 preserved.
+- [Logo header](images/white-bridge/campaigns/2026-12-24-christmas-appreciation/v05/logo-header.jpg) and [greeting body](images/white-bridge/campaigns/2026-12-24-christmas-appreciation/v05/greeting-body.jpg), verified public HTTPS URLs and locally matching bytes. Both versions remain archived.
+- [Source HTML](templates/campaigns/2026-12-24-christmas-appreciation/v05/email.html), [saved Brevo HTML](templates/campaigns/2026-12-24-christmas-appreciation/v05/email-brevo-saved.html), [asset map](templates/campaigns/2026-12-24-christmas-appreciation/v05/asset-map.json). Saved HTML matches source. Draft, no schedule, zero sent; sender ID 2 and existing recipient lists 18 and 19 unchanged; campaign 167 untouched. Production media hosting and fresh inbox click/render testing remain pending.
