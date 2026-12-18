@@ -1,0 +1,16 @@
+{
+  "campaignId": 169,
+  "status": "draft",
+  "artwork": "images/white-bridge/campaigns/2026-12-24-christmas-appreciation/v03/lighter-artwork.jpg",
+  "artworkUrl": "https://raw.githubusercontent.com/WHITE-BRIDGE-FUNDING-GROUP-LLC/email-assets/0300d5abf12310ed2178c58e298cafe3b554a71b/images/white-bridge/campaigns/2026-12-24-christmas-appreciation/v03/lighter-artwork.jpg",
+  "assetCommit": "0300d5abf12310ed2178c58e298cafe3b554a71b",
+  "sha256": "bc2153d761ad0237bdac55c74a08e454ce2ad71f86dd88e910f9a497c2251217",
+  "dimensions": [
+    1122,
+    1402
+  ],
+  "publicDownloadVerified": true,
+  "htmlReadbackMatched": true,
+  "productionHosting": "pending",
+  "inboxTesting": "pending"
+}
